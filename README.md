@@ -1,5 +1,7 @@
 # Vận hành khách sạn / homestay quy mô nhỏ
 
+> **English summary:** This repository is a practical, adaptable SOP handbook for small hotels and homestays. It is intended for owners, managers, front-desk teams, housekeeping, maintenance, and other operations staff. The existing chapters cover service setup, reservations, guest care, room operations, safety, incidents, payments, reviews, shift handovers, revenue and low-season planning. The new advanced chapters (24–33) add demand and revenue forecasting, cross-department SOPs, housekeeping capacity and quality control, preventive maintenance, OTA/channel operations, review analysis, staffing, incident coordination, guest-experience recovery, and an operations dashboard. Examples and figures are explicitly illustrative; local requirements and professional guidance must be verified before implementation.
+
 Bộ tài liệu Markdown này là khung SOP viết mới để cơ sở nhỏ tham khảo, thử nghiệm và điều chỉnh theo mặt bằng, số phòng, nhân sự, kênh bán và yêu cầu nơi hoạt động. Không có kết nối dịch vụ bên ngoài, không sao chép tài liệu nguồn, không chứa thông tin đăng nhập hay dữ liệu khách.
 
 ## Cách áp dụng
@@ -54,3 +56,16 @@ Bộ tài liệu Markdown này là khung SOP viết mới để cơ sở nhỏ t
 | Nơi lưu bản kiểm soát | Điền vị trí nội bộ có giới hạn truy cập |
 
 Trước khi áp dụng, thay các khoảng trống bằng đầu mối thực tế và kiểm tra từng liên kết trong mục lục. Không đưa sổ khách, mã khóa hoặc số liên hệ riêng vào bản công khai.
+
+## Mục lục nâng cao
+
+- [24 — Dự báo nhu cầu và doanh thu theo ngày lưu trú](./24-du-bao-nhu-cau-va-doanh-thu.md): Chuyển dữ liệu đặt phòng thành dự báo có thể hành động, thay vì chỉ ngoại suy doanh thu tháng trước.
+- [25 — SOP liên bộ phận, RACI và bàn giao công việc](./25-sop-lien-bo-phan-va-bang-giao.md): Thiết kế luồng việc xuyên qua lễ tân/đặt phòng, buồng phòng, bảo trì, bếp hoặc dịch vụ phụ trợ và quản lý ca.
+- [26 — Lịch housekeeping, năng lực ca và kiểm soát chất lượng phòng](./26-lich-housekeeping-va-kiem-soat-chat-luong.md): Lập lịch buồng phòng dựa trên khối lượng và thời điểm phòng cần sẵn sàng, đồng thời duy trì kiểm tra chất lượng có tiêu chí.
+- [27 — Bảo trì dự phòng và độ tin cậy thiết bị](./27-bao-tri-du-phong-va-do-tin-cay-thiet-bi.md): Tạo chương trình bảo trì dựa trên mức độ ảnh hưởng, tình trạng thực tế và hướng dẫn nhà sản xuất, thay vì chỉ sửa khi hỏng.
+- [28 — OTA, kênh bán và kiểm soát tồn phòng](./28-ota-kenh-ban-va-kiem-soat-noi-dung.md): Quản trị kênh phân phối trực tuyến như một hệ thống vận hành: nội dung, giá, tồn, điều kiện bán, xác nhận đặt, thay đổi và đối soát.
+- [29 — Phân tích đánh giá khách và vòng lặp cải tiến dịch vụ](./29-phan-tich-danh-gia-va-hoi-vong-cai-tien.md): Biến phản hồi và đánh giá trực tuyến thành tín hiệu cải tiến có thể kiểm chứng, không chạy theo điểm sao hoặc khuyến khích đánh giá sai lệch.
+- [30 — Staffing, định biên và kế hoạch ca linh hoạt](./30-staffing-dinh-bien-va-ke-hoach-ca.md): Lập kế hoạch nhân lực từ nhu cầu công việc, kỹ năng và yêu cầu bao phủ ca, thay vì một tỷ lệ nhân viên/phòng cứng nhắc.
+- [31 — Quản lý sự cố, phân loại mức độ và liên lạc](./31-quan-ly-su-co-va-lien-lac-khan-cap.md): Thiết lập cách nhận diện, bảo vệ người, điều phối, ghi nhận và khôi phục sau sự cố vận hành.
+- [32 — Thiết kế trải nghiệm khách và phục hồi dịch vụ](./32-thiet-ke-trai-nghiem-va-phuc-hoi-dich-vu.md): Thiết kế hành trình lưu trú nhất quán từ trước đặt đến sau trả phòng, đồng thời trao quyền xử lý sự cố dịch vụ trong giới hạn rõ ràng.
+- [33 — Dashboard vận hành và nhịp quản trị hằng ngày](./33-dashboard-van-hanh-va-nhip-quan-tri.md): Thiết kế dashboard gọn, có định nghĩa và phục vụ quyết định theo ca/ngày/tuần.
